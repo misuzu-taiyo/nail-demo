@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Nail Salon Lumiere | 上品でやわらかなネイルサロン</title>
+  <meta
+    name="description"
+    content="上品でやわらかなデザインを大切にするプライベートネイルサロンの練習用サイトです。HTMLとCSSのみで構成された1ページデザインです。"
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =========================
+       ヘッダー
+  ========================== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Lumiere</a>
+
+      <nav class="nav" aria-label="グローバルナビゲーション">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#feature">Feature</a></li>
+          <li><a href="#access">Access</a></li>
+        </ul>
+      </nav>
+
+      <a href="#reserve" class="header-btn">Reserve</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =========================
+         ファーストビュー
+    ========================== -->
+    <section class="hero">
+      <div class="container hero-inner">
+
+        <div class="hero-content">
+          <p class="hero-subtitle">Private Nail Salon</p>
+
+          <h1 class="hero-title">
+            指先に、<br />
+            さりげない上質さを。
+          </h1>
+
+          <p class="hero-text">
+            シンプルネイルやニュアンスデザインを中心に、<br />
+            毎日にそっとなじむ美しい指先をご提案します。
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#menu" class="btn btn-primary">メニューを見る</a>
+            <a href="#reserve" class="btn btn-outline">ご予約はこちら</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-card">
+            <img
+              src="images/hero.jpg"
+              alt="ネイルサロンのメインビジュアル"
+              class="hero-image"
+            />
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================
+         About
+    ========================== -->
+    <section id="about" class="section about">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="section-en">About</p>
+          <h2 class="section-title">落ち着いた空間で、ゆったり過ごすひととき。</h2>
+          <p class="section-text">
+            Lumiereは、上品でやわらかなデザインを大切にする
+            プライベートネイルサロンです。
+          </p>
+        </div>
+
+        <div class="about-inner">
+          <div class="about-image">
+            <img
+              src="images/about.png"
+              alt="ネイルサロンの内観イメージ"
+              class="about-photo"
+            />
+          </div>
+
+          <div class="about-content">
+            <p>
+              丁寧なカウンセリングを通して、
+              お客様のライフスタイルやお好みに寄り添いながら、
+              毎日が少し楽しみになるネイルをご提案します。
+            </p>
+
+            <p>
+              派手すぎない、けれど美しさを感じるデザインを大切にし、
+              オフィスにも日常にもなじむ上品な仕上がりを目指しています。
+            </p>
+
+            <p>
+              はじめての方にも安心してご来店いただけるよう、
+              リラックスできる空間づくりと、
+              やさしく丁寧なご案内を心がけています。
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================
+         Menu
+    ========================== -->
+    <section id="menu" class="section section-soft">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="section-en">Menu</p>
+          <h2 class="section-title">シンプルに楽しめる定番メニュー</h2>
+          <p class="section-text">
+            上品さと日常の取り入れやすさを大切にした、
+            ベーシックなメニューをご用意しています。
+          </p>
+        </div>
+
+        <div class="menu-grid">
+
+          <article class="menu-card">
+            <h3 class="menu-card-title">ワンカラー</h3>
+            <p class="menu-card-price">¥5,500</p>
+            <p class="menu-card-text">
+              シンプルで洗練された印象に仕上がる、
+              定番の人気メニューです。
+            </p>
+          </article>
+
+          <article class="menu-card">
+            <h3 class="menu-card-title">グラデーション</h3>
+            <p class="menu-card-price">¥6,000</p>
+            <p class="menu-card-text">
+              指先を自然に美しく見せてくれる、
+              やわらかな印象のデザインです。
+            </p>
+          </article>
+
+          <article class="menu-card">
+            <h3 class="menu-card-title">フレンチ</h3>
+            <p class="menu-card-price">¥6,500</p>
+            <p class="menu-card-text">
+              清潔感と上品さを兼ね備えた、
+              大人の女性に人気のスタイルです。
+            </p>
+          </article>
+
+          <article class="menu-card">
+            <h3 class="menu-card-title">ニュアンスデザイン</h3>
+            <p class="menu-card-price">¥7,500</p>
+            <p class="menu-card-text">
+              さりげない個性を楽しめる、
+              やわらかく繊細なアートネイルです。
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         Gallery
+    ========================== -->
+    <section id="gallery" class="section gallery">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="section-en">Gallery</p>
+          <h2 class="section-title">デザインサンプル</h2>
+          <p class="section-text">
+            統一感のある色味と、やわらかな世界観で
+            ギャラリーを見せると、サロンらしさがより伝わります。
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="images/gallery-01.jpg" alt="ネイルデザイン1" class="gallery-photo" />
+          </div>
+          <div class="gallery-item">
+            <img src="images/gallery-02.jpg" alt="ネイルデザイン2" class="gallery-photo" />
+          </div>
+          <div class="gallery-item">
+            <img src="images/gallery-03.jpg" alt="ネイルデザイン3" class="gallery-photo" />
+          </div>
+          <div class="gallery-item">
+            <img src="images/gallery-04.jpg" alt="ネイルデザイン4" class="gallery-photo" />
+          </div>
+          <div class="gallery-item">
+            <img src="images/gallery-05.jpg" alt="ネイルデザイン5" class="gallery-photo" />
+          </div>
+          <div class="gallery-item">
+            <img src="images/gallery-06.jpg" alt="ネイルデザイン6" class="gallery-photo" />
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================
+         Feature
+    ========================== -->
+    <section id="feature" class="section section-soft">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="section-en">Feature</p>
+          <h2 class="section-title">大切にしている3つのこと</h2>
+          <p class="section-text">
+            Lumiereでは、技術だけでなく、
+            ご来店いただく時間そのものも心地よいものになるよう大切にしています。
+          </p>
+        </div>
+
+        <div class="feature-grid">
+
+          <article class="feature-card">
+            <p class="feature-number">01</p>
+            <h3 class="feature-title">丁寧なカウンセリング</h3>
+            <p class="feature-text">
+              お好みやライフスタイルに合わせて、
+              無理のないデザインをご提案します。
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <p class="feature-number">02</p>
+            <h3 class="feature-title">落ち着いた空間</h3>
+            <p class="feature-text">
+              ゆったりとした時間の中で、
+              リラックスしながら施術を受けていただけます。
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <p class="feature-number">03</p>
+            <h3 class="feature-title">日常になじむ上品なデザイン</h3>
+            <p class="feature-text">
+              派手すぎず、さりげなく気分が上がる
+              大人のネイルを大切にしています。
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         Access
+    ========================== -->
+    <section id="access" class="section access">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="section-en">Access</p>
+          <h2 class="section-title">アクセス</h2>
+          <p class="section-text">
+            練習用サイトなので、住所や駅名は仮の内容を入れています。
+            実案件ではこの部分を差し替えればOKです。
+          </p>
+        </div>
+
+        <div class="access-inner">
+
+          <div class="access-info">
+            <dl class="access-list">
+              <div class="access-row">
+                <dt>サロン名</dt>
+                <dd>Nail Salon Lumiere</dd>
+              </div>
+              <div class="access-row">
+                <dt>住所</dt>
+                <dd>東京都〇〇区〇〇 1-2-3</dd>
+              </div>
+              <div class="access-row">
+                <dt>最寄駅</dt>
+                <dd>〇〇駅より徒歩5分</dd>
+              </div>
+              <div class="access-row">
+                <dt>営業時間</dt>
+                <dd>10:00 - 19:00</dd>
+              </div>
+              <div class="access-row">
+                <dt>定休日</dt>
+                <dd>不定休</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="access-map">
+            <div class="map-placeholder">Map Area</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         Reserve
+    ========================== -->
+    <section id="reserve" class="section reserve">
+      <div class="container">
+
+        <div class="reserve-box">
+          <p class="section-en">Reserve</p>
+          <h2 class="section-title">ご予約・お問い合わせはこちら</h2>
+          <p class="reserve-text">
+            ご予約やお問い合わせは、
+            お電話または公式LINEよりお気軽にご連絡ください。<br />
+            練習用のため、リンク先はダミーになっています。
+          </p>
+
+          <div class="reserve-buttons">
+            <a href="#" class="btn btn-primary">LINEで予約する</a>
+            <a href="#" class="btn btn-outline">お問い合わせはこちら</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================
+       フッター
+  ========================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-logo">Nail Salon Lumiere</p>
+      <p class="footer-copy">&copy; 2026 Nail Salon Lumiere. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
